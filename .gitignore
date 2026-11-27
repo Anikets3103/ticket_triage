@@ -1,3 +1,18 @@
+
+# API secrets
 .env
-__pycache__/
+.env.*
+
+# Python environment
+venv/
 .venv/
+__pycache__/
+*.pyc
+
+# Generated output
+output/*.csv
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
